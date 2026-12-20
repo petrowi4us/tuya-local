@@ -103,7 +103,7 @@ entities:
         class: measurement
 
   - entity: sensor
-    class: volatile_organic_compounds
+    class: volatile_organic_compounds_parts
     dps:
       - id: 7
         type: integer
@@ -124,7 +124,7 @@ entities:
     translation_key: air_quality
     class: enum
     category: diagnostic
-    hidden: unavailable
+    hidden: true
     dps:
       - id: 23
         type: string
@@ -153,7 +153,7 @@ entities:
     class: problem
     category: diagnostic
     dps:
-      - id: 18
+      - id: 
         type: bitfield
         name: sensor
         mapping:
